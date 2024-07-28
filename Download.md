@@ -9,9 +9,9 @@
 
 * [Debian](https://tracker.debian.org/pkg/opencc)
 * [Ubuntu](https://launchpad.net/ubuntu/+source/opencc)
-* [Fedora](https://apps.fedoraproject.org/packages/opencc/)
-* [Arch Linux](https://www.archlinux.org/packages/community/x86_64/opencc/)
-* [Mac OS (Homebrew)](https://github.com/Homebrew/homebrew-core/blob/master/Formula/opencc.rb)
+* [Fedora](https://packages.fedoraproject.org/pkgs/opencc/opencc/)
+* [Arch Linux](https://archlinux.org/packages/extra/x86_64/opencc/)
+* [Mac (Homebrew)](https://formulae.brew.sh/formula/opencc)
 * [Node.js (npm)](https://npmjs.org/package/opencc)
 
 ## Source code 源代碼
